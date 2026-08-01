@@ -10,13 +10,19 @@ For my files to work on your machine, you first need to have:
 - All the other optional plugins that are called at the beginning of my `.vimrc` file -- either download these with Vundle, or if you don't wish to use them, comment out their lines in `.vimrc`.
  
 The intent is to compile LaTeX with [zathura](https://pwmt.org/projects/zathura/), which can be downloaded from apt. To make zathura your default pdf viewer, open `~/.config/mimeapps.list` and add the following line:
-    application/pdf=org.pwmt.zathura.desktop
+{
+application/pdf=org.pwmt.zathura.desktop
+}
 If you want a different pdf viewer, modify the following line in `.vimrc` accordingly:
-    let g:vimtex_view_method = 'zathura'
+{
+let g:vimtex_view_method = 'zathura'
+}
 
 # Installation
 1. Download the files with
-    git clone https://github.com/si335/vim
+{    
+git clone https://github.com/si335/vim
+}
 2. Put `.vimrc` in your home directory (`~`)
 3. Put `tex.snippets` in your UltiSnips directory (`~/.vim/UltiSnips/`)
 
