@@ -1,6 +1,6 @@
 ## About
 This is my configuration for speedy LaTeX typesetting in Vim using snippets. To see an example of such a workflow, check out Elijan Mastnak's [tutorial](https://ejmastnak.com/tutorials/vim-latex/intro/), which in turn is inspired by this [post](https://castel.dev/post/lecture-notes-1/).  
-My Vim customisation (`.vimrc`) is informed by the tips in the book [Practical Vim](https://pragprog.com/titles/dnvim2/practical-vim-second-edition/). Many of the snippets (`snippets.tex`) are drawn from Gilles Castel's [file](https://github.com/gillescastel/latex-snippets).
+My Vim customisation (`.vimrc`) is informed by the tips in the book [Practical Vim](https://pragprog.com/titles/dnvim2/practical-vim-second-edition/). Many of the snippets here (`tex.snippets`) are drawn from Gilles Castel's [file](https://github.com/gillescastel/latex-snippets).
 
 ## Dependencies
 For my files to work on your machine, you first need to have:
